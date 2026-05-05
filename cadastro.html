@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo-box">
+            <span class="logo-blue">GAME</span><span class="logo-green">HUB BRASIL</span>
+        </div>
+        <div class="nav-icons">
+            <div class="icon-circle">🏠</div>
+            <div class="icon-circle">☰</div>
+            <div class="icon-circle">ⓘ</div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="container">
+            <h1>Cadastro</h1>
+            <form id="formCadastro">
+                <label>Nome de usuário</label>
+                <input type="text" id="nick" placeholder="Insira seu nome de usuário" required>
+
+                <label>Jogo:</label>
+                <input type="text" id="jogo" placeholder="Ex: Roblox, Free Fire" required>
+
+                <div class="linha-dupla">
+                    <div class="item">
+                        <label>Plataforma:</label>
+                        <select id="plataforma">
+                            <option>PC</option>
+                            <option>Celular</option>
+                            <option>Tablet</option>
+                            <option>Console</option>
+                        </select>
+                    </div>
+                    <div class="item">
+                        <label>Idade:</label>
+                        <input type="number" id="idade" required>
+                    </div>
+                </div>
+
+                <button type="submit">Cadastrar</button>
+            </form>
+            
+            <a href="jogadores.html">
+                <button class="btn-secundario">Ver jogadores cadastrados</button>
+            </a>
+        </div>
+    </main>
+    <script src="script.js"></script>
+   
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "api-jogadores",
+  "version": "1.0.0",
+  "description": "API de cadastro de jogadores para GameHub Brasil",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "prisma:generate": "npx prisma generate",
+    "prisma:migrate": "npx prisma migrate dev",
+    "prisma:studio": "npx prisma studio"
+  },
+  "keywords": ["api", "jogadores", "prisma", "mariadb"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.18.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0",
+    "prisma": "6.0.0"
+  }
+}
